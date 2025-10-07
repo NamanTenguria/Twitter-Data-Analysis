@@ -1,0 +1,15 @@
+bokeh
+gensim
+jupyterlab
+matplotlib
+nltk
+nrclex
+numpy
+pandas
+Pillow
+plotly
+scikit-learn
+seaborn
+tabulate
+textblob
+wordcloud
